@@ -1,0 +1,27 @@
+metric,reference,computed,pass
+n_samples,8670522,8670522,True
+n_gaps,49,49,True
+n_segments,890,890,True
+n_active_segments,457,457,True
+n_flagged_active,112,112,True
+n_candidate_valid,345,345,True
+n_short_fragments,25,25,True
+n_groups_2s,320,320,True
+excluded_samples,2165486,2165486,True
+retained_samples,6505036,6505036,True
+retained_active,3134406,3134406,True
+retained_rest,3370630,3370630,True
+label_diff_samples,1079790,1079790,True
+psd_windows_rest_2s,1261,1261,True
+psd_windows_active_2s,1145,1145,True
+est_fs,1925.981,1925.9814898022382,True
+excess_gap_s,885.421,885.4205727196608,True
+ch8_active_rms_uV,0.453,0.4533649025776599,True
+ch9_active_rms_uV,42.147,42.147061813940304,True
+ratio_2s_5-20 Hz,2.51,2.508153000104281,True
+ratio_2s_20-50 Hz,11.7,11.703693651507422,True
+ratio_2s_50-100 Hz,16.66,16.65770513683367,True
+ratio_2s_100-200 Hz,18.91,18.908589444344962,True
+ratio_2s_200-400 Hz,16.06,16.056126689244326,True
+ratio_2s_400-900 Hz,5.51,5.511934378658193,True
+crc32,05B497F7,05B497F7,True

@@ -1,0 +1,5 @@
+metric,value
+Total samples,8670522.0
+Identical original and realigned labels,7590732.0
+Different original and realigned labels,1079790.0
+Label difference percentage,12.453575459470606

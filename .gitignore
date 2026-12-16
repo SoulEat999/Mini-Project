@@ -1,0 +1,6 @@
+Raw_Data/
+Processed_Data/
+*.mat
+
+__pycache__/
+*.pyc
