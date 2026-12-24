@@ -19,7 +19,7 @@ performed on the NinaPro DB3 dataset for the minor project.
 
 ## Scripts
 The corresponding Python scripts are maintained separately in:
-`MDS1/Scripts/DB3_Audit/`
+`NinaPro_DB3/Scripts/DB3_Audit/`
 
 ## Analysis Covered
 - Recording inventory and label coverage
