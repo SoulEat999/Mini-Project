@@ -1,0 +1,64 @@
+{
+  "participants_included": 9,
+  "total_rows": 324000,
+  "p2_class0_first4500_matches_p1_class5_rows30000_34499": true,
+  "duplicate_complete_rows_within_files": 82018,
+  "cross_participant_duplicate_occurrences": 3232,
+  "blocks_tested": 54,
+  "channel_keep_count": 71,
+  "channel_review_count": 1,
+  "verdict": "Files are readable and consistently structured, but extensive duplicated data are present. Resolve duplication provenance before downstream analysis.",
+  "scope": "Raw descriptive audit only. No filtering, cleaning, resampling, modelling or training.",
+  "raw_spectral_analysis": {
+    "sampling_frequency_assumed_hz": 200.0,
+    "nyquist_frequency_hz": 100.0,
+    "filter_applied": false,
+    "notch_filter_applied": false,
+    "rest_class_assumption": 5,
+    "median_active_rest_rms_ratio": 7.6699421622778425,
+    "median_active_rest_db": 17.695841780418245,
+    "median_channel_frequency_hz": 63.375,
+    "median_channel_mean_frequency_hz": 59.31214591412531,
+    "median_50hz_band_fraction": 0.07082269672639208,
+    "median_60hz_band_fraction": 0.09965122005080872
+  },
+  "descriptive_signal_structure": {
+    "participants_included": 9,
+    "channel_count": 8,
+    "class_count": 6,
+    "analysis_type": "Raw descriptive statistics only",
+    "pca_performed": false,
+    "nmf_performed": false,
+    "synergy_decomposition_performed": false,
+    "classification_performed": false,
+    "training_performed": false,
+    "outputs": [
+      "raw_channel_correlations.csv",
+      "raw_class_descriptives.csv",
+      "raw_participant_channel_descriptives.csv",
+      "raw_channel_energy_contribution.csv",
+      "cohort_class_descriptives.csv",
+      "cohort_channel_class_descriptives.csv"
+    ]
+  },
+  "cohort_statistics": {
+    "participants_found": 9,
+    "total_csv_rows": 324000,
+    "total_class_blocks": 54,
+    "channels_assessed": 8,
+    "channel_keep_count": 71,
+    "channel_review_count": 1,
+    "active_rest_contrast": {
+      "participant_count": 9,
+      "active_rest_ratio_mean": 8.022302680243403,
+      "active_rest_ratio_median": 7.669942162277842,
+      "active_rest_ratio_sd": 3.0588043775879363,
+      "active_rest_db_mean": 17.476350962675074,
+      "active_rest_db_median": 17.695841780418245,
+      "active_rest_db_sd": 3.5496578724847003
+    },
+    "statistical_scope": "Descriptive summaries only. No inferential hypothesis tests or predictive modelling."
+  },
+  "continuous_tail_blocks": 32,
+  "blocks_meeting_95pct_tail_match": 54
+}
